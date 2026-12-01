@@ -44,6 +44,9 @@ Une fois activé, retrouvez tous les réglages dans **Seliweb → Paramètres** 
 Ces verrous valent pour tout compte qui n'est pas administrateur WordPress. Test : `php tests/test-roles.php "/chemin/du/site"`.
 
 ## Changelog
+### 1.3.10
+- Manuel PDF mis à jour pour le thème Seliweb-view 0.9.4 : menus de pied de page à rattacher aux emplacements Pied de page 1, 2 et 3 (Apparence → Menus → Gérer les emplacements), nouveau § 4.4.1. Pas de changement de code dans l'extension.
+
 ### 1.3.9
 - Demandes d'adhésion : au moment du refus, l'administrateur choisit de prévenir ou non le demandeur par mail (« Refuser et prévenir par mail » / « Refuser sans mail »). Nouveau mail réglable « Adhésion refusée » dans Paramètres → Mails (expéditeur, sujet, introduction, signature) ; l'introduction permet d'ajouter une explication ou les coordonnées de l'association.
 
